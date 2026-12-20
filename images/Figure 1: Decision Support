@@ -1,0 +1,12 @@
+<figure>
+  <img
+    src="../images/m6-decision-support.webp"
+    alt="Frontier displaying a synthetic payment discrepancy of 35 dollars and requiring independent human review."
+    loading="lazy">
+  <figcaption>
+    Figure 1. Frontier's decision-support prototype
+    presents a potential payment discrepancy while
+    preserving independent reviewer judgment.
+    All displayed information is synthetic.
+  </figcaption>
+</figure>
