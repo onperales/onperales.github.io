@@ -1,0 +1,494 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Obed Perales documents his December 2026 professional development and Frontier HCI capstone progress.">
+  <title>December 2026 - Advancing Frontier | Obed Perales</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.8;
+      color: #253247;
+      background: #f5f7fb;
+    }
+
+    header {
+      background: #142b49;
+      color: white;
+      padding: 55px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    header p { color: #d4e3f5; }
+
+    nav {
+      background: #203e61;
+      text-align: center;
+      padding: 14px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    main {
+      max-width: 960px;
+      margin: 30px auto;
+      padding: 0 16px;
+    }
+
+    article {
+      background: white;
+      padding: 32px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px #142b4910;
+    }
+
+    h2 {
+      color: #173b65;
+      margin-top: 32px;
+    }
+
+    a { color: #1461a0; }
+
+    .metadata {
+      color: #536579;
+      border-bottom: 1px solid #dce4ed;
+      padding-bottom: 20px;
+    }
+
+    .highlight {
+      background: #edf4fb;
+      border-left: 4px solid #1765a3;
+      padding: 18px;
+      margin: 24px 0;
+    }
+
+    .table-container {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+
+    th, td {
+      border: 1px solid #dce4ed;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #203e61;
+      color: white;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #f5f7fb;
+    }
+
+    .button {
+      display: inline-block;
+      background: #1765a3;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      margin: 6px 6px 6px 0;
+    }
+
+    .button:hover {
+      background: #104d80;
+    }
+
+    footer {
+      background: #142b49;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 27px; }
+      nav a { margin: 5px 8px; }
+      article { padding: 20px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>December 2026: Advancing Frontier</h1>
+  <p>
+    Evidence Traceability, Human-Centered Design,
+    and Professional Growth
+  </p>
+</header>
+
+<nav aria-label="Main navigation">
+  <a href="../index.html#home">Home</a>
+  <a href="../index.html#about">About</a>
+  <a href="../index.html#projects">Projects</a>
+  <a href="../index.html#blog">Blog</a>
+  <a href="../index.html#contact">Contact</a>
+</nav>
+
+<main>
+  <article>
+
+    <div class="metadata">
+      <strong>Author:</strong> Obed Perales<br>
+      <strong>Published:</strong>
+      <time datetime="2026-12-19">December 19, 2026</time><br>
+      <strong>Category:</strong>
+      Capstone Development and Professional Growth
+    </div>
+
+    <h2>Reflecting on My Progress</h2>
+
+    <p>
+      December has been an important month in my journey
+      toward completing my master's degree in
+      Human-Computer Interaction at Full Sail University.
+      Since my November journal entry, I have continued
+      developing Frontier while strengthening my
+      understanding of software development, research
+      methodology, usability, and human-centered design.
+    </p>
+
+    <p>
+      My initial motivation for developing Frontier
+      remains the same: to reduce the workload, payment
+      discrepancies, and mental fatigue experienced by
+      medical claims reviewers. However, as the project
+      progresses, I have gained a deeper understanding
+      of the importance of presenting information in a
+      way that allows users to make informed and
+      independent decisions.
+    </p>
+
+    <h2>Identifying a Meaningful Design Challenge</h2>
+
+    <p>
+      One challenge in medical claims review is the
+      amount of time reviewers spend locating contracts,
+      procedure information, submitted claims, and
+      payment documentation.
+    </p>
+
+    <p>
+      Providing a recommendation alone does not fully
+      address this challenge. Reviewers must also be
+      able to identify where the supporting information
+      originated and independently determine whether
+      the recommendation is appropriate.
+    </p>
+
+    <p>
+      This realization influenced my development
+      priorities throughout December. I wanted Frontier
+      to help reviewers locate the information necessary
+      to verify recommendations without removing their
+      responsibility for the final decision.
+    </p>
+
+    <div class="highlight">
+      <strong>Design principle:</strong>
+      Technology should support professional judgment,
+      not replace it. Recommendations should be
+      accompanied by accessible supporting evidence.
+    </div>
+
+    <h2>Milestone 5: Strengthening the Foundation</h2>
+
+    <p>
+      During Milestone 5, I focused on strengthening
+      research isolation, application verification,
+      and the decision-support experience.
+    </p>
+
+    <p>
+      An important part of this milestone was maintaining
+      separation between synthetic demonstrations,
+      research workflows, and operational application
+      functions. This work helped establish a more
+      controlled foundation for future evaluations.
+    </p>
+
+    <ul>
+      <li>Enhanced decision-support presentation.</li>
+      <li>Preservation of independent reviewer decisions.</li>
+      <li>Backend lifecycle verification.</li>
+      <li>Research environment isolation.</li>
+      <li>Synthetic browser demonstration validation.</li>
+      <li>Development and research documentation.</li>
+    </ul>
+
+    <p>
+      This milestone reinforced the importance of
+      verifying application behavior before introducing
+      additional features or conducting research with
+      human participants.
+    </p>
+
+    <h2>Milestone 6: Evidence Traceability</h2>
+
+    <p>
+      Milestone 6 introduced an evidence verification
+      prototype designed to improve transparency and
+      support independent claims review.
+    </p>
+
+    <p>
+      The supporting evidence panel allows reviewers
+      to inspect relevant excerpts from synthetic
+      contracts, submitted claims, and recorded
+      payment information. Relevant text is highlighted
+      so that reviewers can locate the information
+      supporting a recommendation.
+    </p>
+
+    <ul>
+      <li>Supporting evidence navigation.</li>
+      <li>Highlighted source excerpts.</li>
+      <li>Source identity and revision validation.</li>
+      <li>Exact quotation matching.</li>
+      <li>Missing and ambiguous evidence detection.</li>
+      <li>Reviewer inspection acknowledgment.</li>
+      <li>Independent reviewer determination.</li>
+    </ul>
+
+    <p>
+      This prototype was evaluated through ten automated
+      evidence validation tests, all of which passed.
+      Additional browser interaction checks were also
+      completed successfully.
+    </p>
+
+    <p>
+      The current demonstration uses fictional information
+      and remains separate from operational claims
+      processing and participant data collection.
+      Future development will focus on integrating
+      this approach with additional document formats
+      and the broader review workflow.
+    </p>
+
+    <h2>Performance Testing and Memory Management</h2>
+
+    <p>
+      Another important part of my December development
+      work was evaluating the memory consumption of
+      Frontier's frontend demonstration using the
+      Chrome Developer Tools Memory profiler.
+    </p>
+
+    <p>
+      I examined JavaScript heap snapshots, recorded
+      memory allocations during interaction, and
+      compared subsequent snapshots to better
+      understand how memory was being distributed
+      and retained.
+    </p>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Profiling Observation</th>
+            <th scope="col">Measured Heap Size</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Initial heap snapshot</td>
+            <td>13.0 MB</td>
+          </tr>
+          <tr>
+            <td>Subsequent heap snapshot</td>
+            <td>14.0 MB</td>
+          </tr>
+          <tr>
+            <td>Allocation timeline result</td>
+            <td>14.2 MB</td>
+          </tr>
+          <tr>
+            <td>Final comparison snapshot</td>
+            <td>13.4 MB</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      The results showed a relatively small variation
+      in observed heap sizes during the profiling
+      session. The final comparison snapshot also
+      showed a reduction from the preceding heap
+      snapshot.
+    </p>
+
+    <p>
+      These observations were encouraging, although
+      they do not establish that the entire application
+      is free from memory leaks. Additional testing
+      with longer sessions, larger datasets, and
+      lower-resource devices will be necessary.
+    </p>
+
+    <h2>Research and Academic Development</h2>
+
+    <p>
+      Alongside application development, I continued
+      preparing my research documentation, refining
+      my evaluation methodology, and developing the
+      first draft of my thesis.
+    </p>
+
+    <p>
+      My research focuses on understanding whether
+      Frontier can improve claims review efficiency,
+      support payment accuracy, and reduce perceived
+      mental workload while preserving independent
+      professional judgment.
+    </p>
+
+    <p>
+      Feedback from my advisor has helped me simplify
+      aspects of the project and focus on developing
+      a more meaningful and measurable research study.
+    </p>
+
+    <p>
+      My Institutional Review Board application has
+      been submitted and is awaiting a decision.
+      Participant research remains pending the
+      necessary authorization.
+    </p>
+
+    <h2>What I Have Learned</h2>
+
+    <p>
+      One of the most challenging aspects of developing
+      Frontier has been resolving errors discovered
+      during software verification. Although
+      troubleshooting can be frustrating, these
+      experiences have become an important part of
+      my learning journey.
+    </p>
+
+    <p>
+      I have learned that successful software development
+      requires more than implementing new features.
+      It requires careful planning, testing, documentation,
+      evaluation, and a willingness to reconsider
+      previous design decisions.
+    </p>
+
+    <p>
+      My understanding of Human-Computer Interaction
+      has also helped me appreciate that the success
+      of a system should not be measured exclusively
+      by its technical capabilities. The experiences,
+      responsibilities, and limitations of the people
+      using the system must remain central to the
+      development process.
+    </p>
+
+    <h2>Looking Ahead</h2>
+
+    <p>
+      My next objective is to continue improving
+      Frontier's prototype readiness and preparing
+      for its planned usability evaluation.
+    </p>
+
+    <ul>
+      <li>Refine the supporting evidence experience.</li>
+      <li>Improve document references and navigation.</li>
+      <li>Expand performance and regression testing.</li>
+      <li>Evaluate accessibility and responsive design.</li>
+      <li>Prepare authorized participant evaluation.</li>
+      <li>Continue developing my thesis documentation.</li>
+    </ul>
+
+    <p>
+      Ultimately, I hope Frontier will help organizations
+      process payments more efficiently while improving
+      the professional experiences of medical claims
+      reviewers.
+    </p>
+
+    <p>
+      I am proud of the progress I have made so far,
+      and I look forward to continuing this journey
+      as both a software developer and a
+      Human-Computer Interaction researcher.
+    </p>
+
+    <h2>Project Resources</h2>
+
+    <a class="button"
+       href="https://github.com/onperales/frontier-app/releases/tag/v6.0.0-milestone6">
+      Milestone 6 Release
+    </a>
+
+    <a class="button"
+       href="https://github.com/onperales/frontier-app">
+      Frontier Repository
+    </a>
+
+    <a class="button"
+       href="https://trello.com/b/ZuGOxfQe/frontier-hci-capstone-project">
+      Project Management Board
+    </a>
+
+    <p>
+      Repository and project board access may require
+      authorization.
+    </p>
+
+    <hr>
+
+    <p>
+      <a href="november-2026.html">
+        Previous Entry: November 2026 - Building Frontier
+      </a>
+    </p>
+
+    <p>
+      <a href="../index.html#blog">
+        View All Journal Entries
+      </a>
+    </p>
+
+  </article>
+</main>
+
+<footer>
+  <p>&copy; 2026 Obed Perales. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
