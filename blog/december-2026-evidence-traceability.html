@@ -1,0 +1,458 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Making Recommendations Verifiable | Obed Perales</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.8;
+      color: #253247;
+      background: #f5f7fb;
+    }
+
+    header {
+      background: #142b49;
+      color: white;
+      padding: 55px 20px;
+      text-align: center;
+    }
+
+    header h1 { margin: 0; font-size: 36px; }
+    header p { color: #d4e3f5; }
+
+    nav {
+      background: #203e61;
+      text-align: center;
+      padding: 14px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    main {
+      max-width: 960px;
+      margin: 30px auto;
+      padding: 0 16px;
+    }
+
+    article {
+      background: white;
+      padding: 32px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px #142b4910;
+    }
+
+    h2 { color: #173b65; }
+    a { color: #1461a0; }
+
+    .metadata {
+      color: #536579;
+      border-bottom: 1px solid #dce4ed;
+      padding-bottom: 20px;
+    }
+
+    figure {
+      margin: 30px 0;
+      padding: 12px;
+      background: #f5f7fb;
+      border: 1px solid #dce4ed;
+      border-radius: 8px;
+    }
+
+    figure img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    figcaption {
+      margin-top: 12px;
+      color: #536579;
+      font-size: 14px;
+    }
+
+    .highlight {
+      background: #edf4fb;
+      border-left: 4px solid #1765a3;
+      padding: 18px;
+      margin: 24px 0;
+    }
+
+    .button {
+      display: inline-block;
+      background: #1765a3;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      margin: 6px 6px 6px 0;
+    }
+
+    footer {
+      background: #142b49;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 27px; }
+      nav a { margin: 5px 8px; }
+      article { padding: 20px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Making Recommendations Verifiable</h1>
+  <p>Building Frontier's Evidence Traceability Feature</p>
+</header>
+
+<nav aria-label="Main navigation">
+  <a href="../index.html#home">Home</a>
+  <a href="../index.html#about">About</a>
+  <a href="../index.html#projects">Projects</a>
+  <a href="../index.html#blog">Blog</a>
+  <a href="../index.html#contact">Contact</a>
+</nav>
+
+<main>
+  <article>
+
+    <div class="metadata">
+      <strong>Author:</strong> Obed Perales<br>
+      <strong>Published:</strong>
+      <time datetime="2026-12-19">December 19, 2026</time><br>
+      <strong>Project:</strong> Frontier HCI Capstone<br>
+      <strong>Category:</strong>
+      Feature Development and Design Retrospective
+    </div>
+
+    <h2>My Goal for December</h2>
+
+    <p>
+      My primary development goal this month was to
+      improve Frontier's ability to support medical
+      claims reviewers by making the information
+      behind discrepancy recommendations easier
+      to locate and verify.
+    </p>
+
+    <p>
+      As I continued developing my capstone project,
+      I recognized that identifying a payment
+      discrepancy was only part of the problem.
+      Reviewers also need convenient access to
+      the supporting documentation before making
+      an informed determination.
+    </p>
+
+    <h2>The Problem</h2>
+
+    <p>
+      Medical claims review can require locating
+      contracts, submitted claims, procedure
+      information, and payment records across
+      multiple sources.
+    </p>
+
+    <p>
+      Even when a recommendation is available,
+      reviewers may still spend significant time
+      searching for the information necessary
+      to determine whether it is correct.
+    </p>
+
+    <p>
+      I wanted to address this issue without
+      removing the reviewer from the decision-making
+      process or encouraging unquestioned acceptance
+      of recommendations.
+    </p>
+
+    <h2>My Development Strategy</h2>
+
+    <p>
+      I developed an isolated evidence verification
+      prototype using React, JavaScript modules,
+      and synthetic test fixtures. The feature
+      organizes supporting information into
+      accessible references that reviewers can
+      inspect alongside a discrepancy recommendation.
+    </p>
+
+    <p>
+      My development approach was informed by my
+      high-level design document, advisor feedback,
+      previous coursework in Human-Computer
+      Interaction, and research concerning mental
+      workload and human-centered decision support.
+    </p>
+
+    <figure>
+      <img
+        src="../images/m6-decision-support.png"
+        alt="Frontier decision support displaying a synthetic contract allowance of 180 dollars, recorded payment of 145 dollars, and a 35 dollar discrepancy."
+        loading="lazy">
+      <figcaption>
+        Figure 1. Frontier's decision-support prototype
+        presents financial evidence and a discrepancy
+        recommendation while maintaining the
+        requirement for independent human review.
+        All displayed information is synthetic.
+      </figcaption>
+    </figure>
+
+    <h2>Building the Supporting Evidence Feature</h2>
+
+    <p>
+      The evidence panel provides separate navigation
+      options for contract allowances, submitted
+      claims, and recorded payments. Each reference
+      identifies its synthetic source and revision,
+      and the relevant quotation is highlighted
+      within the supporting text.
+    </p>
+
+    <p>
+      I implemented validation mechanisms to check
+      whether the referenced source exists, whether
+      its revision matches, and whether the quotation
+      can be located accurately.
+    </p>
+
+    <p>
+      When supporting information is missing,
+      ambiguous, or inconsistent, the feature
+      identifies the problem rather than presenting
+      an unverified quotation as reliable evidence.
+    </p>
+
+    <figure>
+      <img
+        src="../images/m6-supporting-evidence.png"
+        alt="Frontier supporting evidence panel with a highlighted synthetic contract allowance and independent reviewer determination controls."
+        loading="lazy">
+      <figcaption>
+        Figure 2. The supporting evidence panel
+        highlights relevant source information and
+        provides a reviewer inspection acknowledgment
+        without selecting the reviewer's final decision.
+      </figcaption>
+    </figure>
+
+    <div class="highlight">
+      <strong>Human-centered design principle:</strong>
+      Locating supporting evidence does not establish
+      that a recommendation is correct. The reviewer
+      remains responsible for independently evaluating
+      the information and making the final decision.
+    </div>
+
+    <h2>Testing and Validation</h2>
+
+    <p>
+      To verify the evidence validation logic, I used
+      the Node.js test runner to execute ten automated
+      tests covering successful quotation matching,
+      missing sources, incorrect revisions, duplicate
+      source identities, ambiguous excerpts, and
+      invalid quotation offsets.
+    </p>
+
+    <p>
+      All ten tests passed. I also completed browser
+      interaction checks to evaluate the presentation
+      and behavior of the isolated demonstration.
+    </p>
+
+    <figure>
+      <img
+        src="../images/m6-validation-tests.png"
+        alt="Terminal output showing ten successful Frontier evidence validation tests."
+        loading="lazy">
+      <figcaption>
+        Figure 3. Automated verification results for
+        the Milestone 6 evidence validation component.
+        Ten tests passed with no failures.
+      </figcaption>
+    </figure>
+
+    <p>
+      These results provide technical verification
+      of the tested feature. They do not establish
+      that Frontier reduces reviewer workload or
+      improves actual claims review accuracy.
+      Those outcomes remain subjects of the planned
+      usability evaluation.
+    </p>
+
+    <h2>Monthly Retrospective</h2>
+
+    <h3>What Went Right?</h3>
+
+    <p>
+      I successfully completed two major development
+      milestones, implemented an evidence verification
+      prototype, and published the Milestone 6 release
+      through GitHub.
+    </p>
+
+    <p>
+      I am particularly encouraged by the progress
+      I made in connecting the application's technical
+      features with the needs of medical claims
+      reviewers. The successful automated tests and
+      browser checks provided measurable evidence
+      of development progress.
+    </p>
+
+    <h3>What Went Wrong?</h3>
+
+    <p>
+      Some development tasks required more time
+      than I originally anticipated. Resolving
+      software verification errors and maintaining
+      research isolation were challenging.
+    </p>
+
+    <p>
+      Balancing software development, research
+      documentation, thesis writing, and assignment
+      deadlines also required careful prioritization.
+      I recognized that attempting to address too
+      many improvements simultaneously could
+      interfere with completing essential features.
+    </p>
+
+    <h3>How Can I Improve?</h3>
+
+    <p>
+      Moving forward, I want to improve my time
+      management by dividing development work into
+      smaller, measurable tasks and identifying
+      acceptance criteria before implementation.
+    </p>
+
+    <p>
+      I also want to maintain more consistent
+      documentation throughout development rather
+      than waiting until the end of each milestone.
+      This will help me communicate progress,
+      identify unresolved issues, and make better
+      use of advisor feedback.
+    </p>
+
+    <h2>Applying Previous Coursework</h2>
+
+    <p>
+      My previous coursework in Human-Computer
+      Interaction has reinforced the importance of
+      usability, cognitive workload, transparency,
+      and user control.
+    </p>
+
+    <p>
+      This knowledge directly influenced the evidence
+      panel design. Instead of focusing exclusively
+      on technical functionality, I considered how
+      reviewers locate information, interpret
+      recommendations, and maintain responsibility
+      for their decisions.
+    </p>
+
+    <h2>Advisor Feedback and Next Steps</h2>
+
+    <p>
+      My advisor's feedback has helped me refine
+      the scope of my research, clarify measurable
+      outcomes, and maintain a stronger distinction
+      between application verification and
+      participant evaluation.
+    </p>
+
+    <p>
+      I am ready to continue the next phase of
+      prototype development. My priorities include
+      improving document references, preparing
+      additional synthetic scenarios, and refining
+      the usability evaluation process.
+    </p>
+
+    <p>
+      My Institutional Review Board application
+      remains pending. Human participant research
+      will proceed only after the necessary
+      authorization has been obtained.
+    </p>
+
+    <p>
+      Overall, this month's experience has reminded
+      me how much I have learned throughout my
+      capstone journey. Each technical challenge
+      has contributed to my growth as a developer
+      and Human-Computer Interaction researcher.
+    </p>
+
+    <h2>Project Resources</h2>
+
+    <a class="button"
+       href="https://github.com/onperales/frontier-app/releases/tag/v6.0.0-milestone6">
+      Milestone 6 Release
+    </a>
+
+    <a class="button"
+       href="https://trello.com/b/ZuGOxfQe/frontier-hci-capstone-project">
+      Project Management Board
+    </a>
+
+    <p>
+      Project resource access may require authorization.
+    </p>
+
+    <hr>
+
+    <p>
+      <a href="december-2026.html">
+        Read My December Development Journal
+      </a>
+    </p>
+
+    <p>
+      <a href="november-2026.html">
+        Read My November Development Journal
+      </a>
+    </p>
+
+    <p>
+      <a href="../index.html#blog">
+        View All Journal Entries
+      </a>
+    </p>
+
+  </article>
+</main>
+
+<footer>
+  <p>&copy; 2026 Obed Perales. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
